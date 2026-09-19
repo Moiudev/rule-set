@@ -1,0 +1,14 @@
+include:aiqicha
+include:qcc
+include:qixin
+include:tianyancha
+
+qichamao.com
+qizhidao.com
+qyyjt.cn
+shuidi.cn
+x315.com
+
+# 信查查
+xcc.cn
+xinchacha.com

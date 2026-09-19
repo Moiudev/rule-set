@@ -1,0 +1,13 @@
+videopress.com
+w.org
+wordcamp.org
+wordpress.com
+wordpress.net
+wordpress.org
+wordpress.tv
+wp-themes.com
+wp.com
+wpvip.com
+
+full:stats.wordpress.com @telemetry
+full:stats.wp.com @telemetry

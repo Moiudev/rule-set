@@ -1,0 +1,64 @@
+# This file contains domains for software telemetry, error reporting and diagnostics.
+
+## Telemetry service providers
+include:growingio
+include:segment
+include:sentry
+
+51.la
+appsflyer.com
+appsflyersdk.com
+bugsnag.com
+flurry.com
+freshmarketer.com
+hotjar.com
+luckyorange.com
+mouseflow.com
+
+## Internal telemetry
+include:adobe @telemetry
+include:akamai @telemetry
+include:alibaba @telemetry
+include:amplitude @telemetry
+include:avito @telemetry
+include:baidu @telemetry
+include:bytedance @telemetry
+include:category-food-cn @telemetry
+include:cloudflare @telemetry
+include:cloudflare-cn @telemetry
+include:disney @telemetry
+include:duolingo @telemetry
+include:firebase @telemetry
+include:gog @telemetry
+include:hetzner @telemetry
+include:hoyoverse @telemetry
+include:hunantv @telemetry
+include:iqiyi @telemetry
+include:jd @telemetry
+include:kontur @telemetry
+include:kuaishou @telemetry
+include:mailru-group @telemetry
+include:meitu @telemetry
+include:microsoft @telemetry
+include:mihoyo-cn @telemetry
+include:mindbox @telemetry
+include:mozilla @telemetry
+include:netease @telemetry
+include:openai @telemetry
+include:osu @telemetry
+include:ozon @telemetry
+include:paypal @telemetry
+include:pikpak @telemetry
+include:rostelecom @telemetry
+include:sber @telemetry
+include:sina @telemetry
+include:tcl @telemetry
+include:tencent @telemetry
+include:unity @telemetry
+include:wildberries @telemetry
+include:wordpress @telemetry
+include:x5 @telemetry
+include:xhamster @telemetry
+include:xiaomi @telemetry
+include:yandex @telemetry
+include:zhihu @telemetry
